@@ -25,7 +25,6 @@ Predecir la estructura del complejo entre la proteína adaptadora GRB2 y un inhi
 
 | Ruta | Contenido |
 |---|---|
-| `README.md` | Este informe |
 | [`figuras/`](figuras/) | Capturas citadas en este informe |
 
 ---
