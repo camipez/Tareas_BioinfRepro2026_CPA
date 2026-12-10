@@ -1,7 +1,7 @@
 # Tarea 2.2 — Genética de poblaciones con software especializado
 
 **Curso** Bioinformática e investigación reproducible para análisis genómicos
-**Unidad 2** Control de calidad de datos NGS 
+**Unidad 2** Datos de genotipos
 **Estudiante** Camila Astorga
 **Profesor** Ricardo Verdugo
 **Institución** Facultad de Ciencias Químicas y Farmacéuticas, Universidad de Chile
